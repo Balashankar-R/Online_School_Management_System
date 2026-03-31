@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0056D6;
+  --primary-dark: #003A8F;
+  --accent: #00A8E8;
+  --background: #FFFFFF;
+  --background-light: #F7F9FC;
+  --background-muted: #EEF2F7;
+  --text-primary: #1A1A1A;
+  --text-secondary: #5F6B7A;
+  --text-muted: #8A94A6;
+  --border: #DCE1E7;
+}
+
+body {
+  color: var(--text-primary);
+  background: var(--background);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-button font-medium transition-all duration-300 hover:bg-primary-hover hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .btn-secondary {
+    @apply bg-transparent border border-primary text-primary px-6 py-3 rounded-button font-medium transition-all duration-300 hover:bg-primary/5 hover:shadow-md hover:-translate-y-0.5 active:translate-y-0;
+  }
+  .card {
+    @apply bg-white/90 backdrop-blur-md border border-white/20 rounded-card shadow-card p-6 transition-all duration-300 hover:shadow-2xl hover:-translate-y-1;
+  }
+  .input-field {
+    @apply h-11 border border-border rounded-input px-3.5 py-2.5 bg-white transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-primary/20 focus:border-primary placeholder-text-muted;
+  }
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-lg border border-white/40 shadow-xl;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+  }
+  .animate-slide-up {
+    animation: slideUp 0.5s ease-out forwards;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Global Recharts Tooltip Override */
+.recharts-tooltip-wrapper .recharts-default-tooltip {
+  background-color: #ffffff !important;
+  border-radius: 8px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1) !important;
+}
+.recharts-tooltip-item-name, .recharts-tooltip-item-value, .recharts-tooltip-label {
+  color: #1e293b !important;
+  font-weight: 600 !important;
+}

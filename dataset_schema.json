@@ -1,0 +1,49 @@
+{
+    "Classes": [
+        "class_id",
+        "name",
+        "grade_level"
+    ],
+    "Subjects": [
+        "subject_id",
+        "name",
+        "code"
+    ],
+    "Assignments": [
+        "assignment_id",
+        "class_id",
+        "subject_id",
+        "title",
+        "due_date",
+        "max_marks"
+    ],
+    "Students": [
+        "student_id",
+        "first_name",
+        "last_name",
+        "date_of_birth",
+        "enrollment_date",
+        "status"
+    ],
+    "Grades": [
+        "grade_id",
+        "student_id",
+        "assignment_id",
+        "marks_obtained",
+        "graded_at"
+    ],
+    "Attendance": [
+        "attendance_id",
+        "student_id",
+        "class_id",
+        "date",
+        "status"
+    ],
+    "Financials": [
+        "record_id",
+        "student_id",
+        "amount",
+        "type",
+        "status"
+    ]
+}

@@ -1,0 +1,28 @@
+
+C:\Users\jeyac\OneDrive\Desktop\Balashankar\Project\frontend\src\app\(dashboard)\dashboard\analytics\learning-stability\page.tsx
+  48:6  warning  React Hook useEffect has a missing dependency: 'loadData'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\jeyac\OneDrive\Desktop\Balashankar\Project\frontend\src\app\(dashboard)\dashboard\analytics\page.tsx
+   3:10   error  'useState' is defined but never used                             @typescript-eslint/no-unused-vars
+  33:129  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\jeyac\OneDrive\Desktop\Balashankar\Project\frontend\src\app\(dashboard)\dashboard\ledger\page.tsx
+  23:6  warning  React Hook useEffect has a missing dependency: 'loadHistory'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+
+C:\Users\jeyac\OneDrive\Desktop\Balashankar\Project\frontend\src\app\(marketing)\contact\page.tsx
+  23:41  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+C:\Users\jeyac\OneDrive\Desktop\Balashankar\Project\frontend\src\app\(marketing)\login\page.tsx
+  27:9  error  Expected an assignment or function call and instead saw an expression  @typescript-eslint/no-unused-expressions
+
+C:\Users\jeyac\OneDrive\Desktop\Balashankar\Project\frontend\src\app\(marketing)\page.tsx
+  89:23  error  'i' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\jeyac\OneDrive\Desktop\Balashankar\Project\frontend\src\app\(marketing)\product\page.tsx
+   1:25   error  'Zap' is defined but never used                                  @typescript-eslint/no-unused-vars
+   2:8    error  'Image' is defined but never used                                @typescript-eslint/no-unused-vars
+  69:218  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+  86:257  error  `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`  react/no-unescaped-entities
+
+✖ 11 problems (9 errors, 2 warnings)
+

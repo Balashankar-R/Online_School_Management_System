@@ -1,0 +1,37 @@
+version: "3.9"
+
+services:
+  backend:
+    build: ./backend
+    restart: always
+    env_file:
+      - ./backend/.env
+    ports:
+      - "4000:4000"
+
+  analytics-service:
+    build: ./analytics-service
+    restart: always
+    env_file:
+      - ./analytics-service/.env
+    ports:
+      - "5000:5000"
+
+  ledger-service:
+    build: ./ledger-service
+    restart: always
+    env_file:
+      - ./ledger-service/.env
+    ports:
+      - "6000:6000"
+
+  frontend:
+    build: ./frontend
+    restart: always
+    env_file:
+      - ./frontend/.env
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+
